@@ -1,0 +1,10 @@
+name: ara5192
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Digital Farming Games Chronicler — digital farming games chronicler with timeline, milestones, notes and retrospective (ARA 5192, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5192:
+    main: src/main.cr
